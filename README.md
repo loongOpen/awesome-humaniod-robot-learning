@@ -26,3 +26,4 @@ Here are some learning resources on humanoid robots, categorized into courses, b
 ## Resources
 - [Whole-Body Dynamics Control Software Package for Humanoid Robots](https://github.com/loongOpen/OpenLoong-Dyn-Control)
 - [Humanoid-Gym: Reinforcement Learning for Humanoid Robot with Zero-Shot Sim2Real Transfer](https://github.com/roboterax/humanoid-gym)
+- [BotsTest AI Lab](https://ai.botstest.com/): Zero-install browser embodied-AI and MuJoCo WASM workbench with 74 official robot models, 41 benchmarks, 18 VLA policy specs (ACT, SmolVLA, π0.5, RT-1-X), and an OXE/LeRobot/OpenPI lab
